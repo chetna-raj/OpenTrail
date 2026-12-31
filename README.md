@@ -60,10 +60,10 @@ npm run serve
 - Ask questions anytime in **[GitHub Discussions](https://github.com/MeridionLabs/OpenTrail/discussions)**.
 
 ## Review Expectations
-                                                                                                                                                    
 
 Maintainers and area reviewers aim for a **first review response within 24 hours** as an operating goal (not a strict guarantee). Keep pull requests small, focused, and linked to an issue.
 
 ## License
 
 [MIT](LICENSE)
+
